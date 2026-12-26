@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- DefaultSpringConfig close/icon-shrink springs scaled by 0.5217 -->
-    <item name="swipe_up_rect_x_stiffness" type="dimen" format="float">235</item>
-    <item name="swipe_up_rect_y_stiffness" type="dimen" format="float">209</item>
-    <item name="swipe_up_rect_scale_stiffness_v2" type="dimen" format="float">261</item>
+    <!-- Balanced 60Hz close/icon-shrink springs (critically damped, zero overshoot) -->
+    <item name="swipe_up_rect_x_stiffness" type="dimen" format="float">310</item>
+    <item name="swipe_up_rect_y_stiffness" type="dimen" format="float">295</item>
+    <item name="swipe_up_rect_scale_stiffness_v2" type="dimen" format="float">340</item>
     <item name="swipe_up_rect_x_damping_ratio" type="dimen" format="float">0.999</item>
     <item name="swipe_up_rect_y_damping_ratio" type="dimen" format="float">0.999</item>
     <item name="swipe_up_rect_scale_damping_ratio_v2" type="dimen" format="float">0.999</item>
 
-    <!-- Widget launch springs (same 0.5217 frequency scale) -->
-    <item name="widget_x_stiffness" type="dimen" format="float">235</item>
-    <item name="widget_y_stiffness" type="dimen" format="float">287</item>
-    <item name="widget_rect_scale_stiffness" type="dimen" format="float">313</item>
+    <!-- Widget launch springs -->
+    <item name="widget_x_stiffness" type="dimen" format="float">310</item>
+    <item name="widget_y_stiffness" type="dimen" format="float">350</item>
+    <item name="widget_rect_scale_stiffness" type="dimen" format="float">380</item>
 
     <!-- Legacy spring resources -->
-    <item name="swipe_up_rect_scale_stiffness" type="dimen" format="float">104</item>
+    <item name="swipe_up_rect_scale_stiffness" type="dimen" format="float">240</item>
     <item name="swipe_up_rect_scale_damping_ratio" type="dimen" format="float">0.999</item>
 </resources>

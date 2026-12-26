@@ -9,21 +9,21 @@ Tested on Xiaomi Redmi Note 10 (mojito / sunny), Infinity X 4.3, Launcher3QuickS
 | Resource | Default | FrameMend |
 |---|---|---|
 | `bool/config_enableLauncherBlur` | `true` | `false` |
-| `dimen/swipe_up_rect_x_stiffness` | 450 | 235 |
-| `dimen/swipe_up_rect_y_stiffness` | 400 | 209 |
-| `dimen/swipe_up_rect_scale_stiffness_v2` | 500 | 261 |
+| `dimen/swipe_up_rect_x_stiffness` | 450 | 310 |
+| `dimen/swipe_up_rect_y_stiffness` | 400 | 295 |
+| `dimen/swipe_up_rect_scale_stiffness_v2` | 500 | 340 |
 | `dimen/swipe_up_rect_x_damping_ratio` | 0.965 | 0.999 |
 | `dimen/swipe_up_rect_y_damping_ratio` | 0.95 | 0.999 |
 | `dimen/swipe_up_rect_scale_damping_ratio_v2` | 0.99 | 0.999 |
-| `dimen/widget_x_stiffness` | 450 | 235 |
-| `dimen/widget_y_stiffness` | 550 | 287 |
-| `dimen/widget_rect_scale_stiffness` | 600 | 313 |
-| `dimen/swipe_up_rect_scale_stiffness` | 200 | 104 |
+| `dimen/widget_x_stiffness` | 450 | 310 |
+| `dimen/widget_y_stiffness` | 550 | 350 |
+| `dimen/widget_rect_scale_stiffness` | 600 | 380 |
+| `dimen/swipe_up_rect_scale_stiffness` | 200 | 240 |
 | `dimen/swipe_up_rect_scale_damping_ratio` | 0.75 | 0.999 |
 | `integer/config_allAppsOpenDuration` | 600 | 133 |
 | `integer/config_allAppsCloseDuration` | 300 | 133 |
-| `interpolator/emphasized_interpolator` | path interpolator | spring curve ω 7.2, ζ 0.97 |
-| `interpolator/app_open_x` | path interpolator | spring curve ω 8.2, ζ 0.97 |
+| `interpolator/emphasized_interpolator` | path interpolator | balanced 60 Hz curve |
+| `interpolator/app_open_x` | path interpolator | balanced 60 Hz curve |
 
 `dimen/max_shadow_radius` is already `0dp` on Infinity X, so it is not overridden.
 
@@ -45,7 +45,7 @@ The spring frequency scale is `0.5217` (`(350/350)² × (290/310) × 0.747²`), 
 
 1. Install [Mountify](https://github.com/KOWX712/mountify) v2.0.5 or newer as a KernelSU metamodule and reboot.
    - Verify `/data/adb/metamodule` exists.
-2. Install `FrameMend-v1.0.0.zip` in KernelSU Manager → Modules.
+2. Install `FrameMend-v1.0.2.zip` in KernelSU Manager → Modules.
 3. Reboot.
 4. Verify:
 
